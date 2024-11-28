@@ -1,0 +1,22 @@
+- `api/.env`
+```
+KC_AUTH_URL= https://dev.loginproxy.gov.bc.ca/auth
+KC_AUTH_REALM=standard
+KC_AUTH_CLIENT_ID=bcat-standard-4952
+INFRASTRUCTURE_FORM=
+INFRASTRUCTURE_API_KEY=
+NETWORK_FORM=
+NETWORK_API_KEY=
+```
+![CleanShot 2024-11-27 at 17 10 48@2x](https://github.com/user-attachments/assets/b0b2e3d3-a7ea-4fca-8d1e-34698e10fc8a)
+
+- `client/.env`
+```
+NEXT_PUBLIC_REDIRECT_URI= http://localhost:3000
+NEXT_PUBLIC_KC_AUTH_URL= https://dev.loginproxy.gov.bc.ca/auth
+NEXT_PUBLIC_KC_AUTH_REALM=standard
+NEXT_PUBLIC_KC_AUTH_CLIENT_ID=bcat-standard-4952
+NEXT_PUBLIC_SERVER_URL= http://localhost:8080/api/v1
+NEXT_PUBLIC_INFRASTRUCTURE_PROJECT=bb0871ca-516f-42ed-91e6-3f8175d18448
+NEXT_PUBLIC_NETWORK_PROJECT=
+```
