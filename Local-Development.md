@@ -29,4 +29,4 @@ NEXT_PUBLIC_NETWORK_PROJECT=
 
 ## DB Migration
 
-![dump](https://github.com/user-attachments/assets/3eb12e89-8bbe-4dd9-ba6e-756374499e9c)
+[dump](https://github.com/user-attachments/assets/3eb12e89-8bbe-4dd9-ba6e-756374499e9c)
