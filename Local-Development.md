@@ -29,7 +29,7 @@ NEXT_PUBLIC_NETWORK_PROJECT=<Grab the id from url>
 
 ## DB Migration
 
-- There is not migration as I believe when project started, it was urgent, so they use sql files to directly interact with db. So you need to follow the following steps to create db and tables locally. 
+- There is no migration files as I believe when project started, it was urgent, so they used sql files to directly interact with db. So you need to follow the following steps to create db and tables locally. 
 - I have fetched the latest db schema from openshift. This file is called `dump.dump`
 
 (Because Github not support `.dump` extension here, so please right click the following link and save as `dump.dump` as file name with ext.)
