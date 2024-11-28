@@ -28,5 +28,6 @@ NEXT_PUBLIC_NETWORK_PROJECT=
 - start: `make run-local`
 
 ## DB Migration
+(Because Github not support `.dump` extension here, so please right click the following link and save as `dump.dump` as file name with ext.)
 
 [dump](https://github.com/user-attachments/assets/3eb12e89-8bbe-4dd9-ba6e-756374499e9c)
