@@ -31,3 +31,29 @@ NEXT_PUBLIC_NETWORK_PROJECT=
 (Because Github not support `.dump` extension here, so please right click the following link and save as `dump.dump` as file name with ext.)
 
 [dump](https://github.com/user-attachments/assets/3eb12e89-8bbe-4dd9-ba6e-756374499e9c)
+
+- And now run this command to create db with this `dump.dump` file. (you have to install `pg_restore` command on mac)
+`pg_restore -h localhost  -U db2inst1 --no-owner --role=db2inst1 -v -e -c -C -d template1 dump.dump`
+
+- Run these sql to insert some default values
+```sql
+
+INSERT INTO app_bcat."BCAT_STATUS"  ("STATUS_ID", "NAME") VALUES (1, 'RECEIVED');
+INSERT INTO app_bcat."BCAT_STATUS"  ("STATUS_ID", "NAME") VALUES (2, 'ASSIGNED');
+INSERT INTO app_bcat."BCAT_STATUS"  ("STATUS_ID", "NAME") VALUES (3, 'APPROVED');
+INSERT INTO app_bcat."BCAT_STATUS"  ("STATUS_ID", "NAME") VALUES (4, 'DENIED');
+INSERT INTO app_bcat."BCAT_STATUS"  ("STATUS_ID", "NAME") VALUES (5, 'WORKSHOP');
+
+
+--
+-- BCAT_COMPLETION_STATUS
+--
+INSERT INTO app_bcat."BCAT_COMPLETION_STATUS"  ("COMPLETION_STATUS_ID", "NAME") VALUES (1, 'IN_PROGRESS');
+INSERT INTO app_bcat."BCAT_COMPLETION_STATUS"  ("COMPLETION_STATUS_ID", "NAME") VALUES (2, 'COMPLETE');
+
+--
+-- BCAT_APPLICATION_TYPE
+--
+INSERT INTO app_bcat."BCAT_APPLICATION_TYPE"  ("APPLICATION_TYPE_ID", "NAME") VALUES (1, 'INFRASTRUCTURE');
+INSERT INTO app_bcat."BCAT_APPLICATION_TYPE"  ("APPLICATION_TYPE_ID", "NAME") VALUES (2, 'NETWORK');
+```
