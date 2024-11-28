@@ -63,6 +63,6 @@ INSERT INTO app_bcat."BCAT_APPLICATION_TYPE"  ("APPLICATION_TYPE_ID", "NAME") VA
 ```
 
 ## Final
-- Once you login with your IDIR, it will create a user in table `BCAT_USER`, then you update the values as the following screenshot
+- Once you login with your IDIR, it will create a user in table `BCAT_USER`, then you update the values as the following screenshot, then you should be able to see the page.
 ![CleanShot 2024-11-27 at 17 20 57@2x](https://github.com/user-attachments/assets/78a45c1c-35cb-4393-80ff-b5b6fb5d3543)
 
