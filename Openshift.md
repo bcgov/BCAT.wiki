@@ -22,9 +22,11 @@ EX:
 4. now you can connect to openshift db with `port: 6432` locally
 
 - grab the db creds from secrets
+
 ![CleanShot 2024-11-29 at 09 42 21](https://github.com/user-attachments/assets/0f553264-a644-4572-84cf-7040c143e311)
 
-- dbeaver
+- dbeaver (optional)
+
 ![CleanShot 2024-11-29 at 09 43 45](https://github.com/user-attachments/assets/47aaf90b-166d-4246-a1b1-f135e0ac22c6)
 
 5. dump db
