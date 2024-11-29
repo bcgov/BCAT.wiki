@@ -5,7 +5,8 @@ We take `dev` as example in the following:
 `brew install openshift-cli`
 
 2. login to openshift
-copy and paste to your terminal
+
+- copy and paste to your terminal
 
 ![CleanShot 2024-11-29 at 09 36 37](https://github.com/user-attachments/assets/045d9efd-6d2e-43df-9375-ba5b49f367b9)
 ![CleanShot 2024-11-29 at 09 37 19](https://github.com/user-attachments/assets/556c7f01-d0c4-496d-8798-7c6053e65ebb)
